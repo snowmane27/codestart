@@ -1,0 +1,2 @@
+# codestart
+for base guild!
